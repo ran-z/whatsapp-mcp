@@ -1,5 +1,7 @@
 # WhatsApp MCP Server
 
+> **Read-only fork.** The send tools (`send_message`, `send_file`, `send_audio_message`) and the bridge's `/api/send` endpoint are removed, and the bridge's REST API listens on 127.0.0.1 only (upstream listened on all interfaces with no authentication).
+
 This is a Model Context Protocol (MCP) server for WhatsApp.
 
 With this you can search and read your personal Whatsapp messages (including images, videos, documents, and audio messages), search your contacts and send messages to either individuals or groups. You can also send media files including images, videos, documents, and audio messages.
