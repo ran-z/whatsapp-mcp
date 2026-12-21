@@ -1,6 +1,6 @@
 # WhatsApp MCP Server
 
-> **Read-only fork.** The send tools (`send_message`, `send_file`, `send_audio_message`) and the bridge's `/api/send` endpoint are removed, and the bridge's REST API listens on 127.0.0.1 only (upstream listened on all interfaces with no authentication).
+> **Fork change:** the bridge's REST API listens on 127.0.0.1 only. Upstream listened on all interfaces with no authentication, so any device on the network could send messages through it.
 
 This is a Model Context Protocol (MCP) server for WhatsApp.
 
